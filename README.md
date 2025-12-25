@@ -25,12 +25,11 @@ A standout feature is the integration of **CLIP (Contrastive Language-Image Pre-
    ```bash
    git clone [https://github.com/StefanoBlando/real-estate-ai-agent.git](https://github.com/StefanoBlando/real-estate-ai-agent.git)
 
-   nstall the required packages:
-Bash
-2. stall the required packages:
+
+2. Install the required packages:
 ```bash
     pip install -r requirements.txt
-
+ ```
 License
 
 This project is licensed under the GNU General Public License v3.0. See the LICENSE file for more details.
