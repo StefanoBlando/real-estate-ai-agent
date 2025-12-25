@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+.Trash-1001/
+info/
+files/
+*.trashinfo
+.workspace-submit.json

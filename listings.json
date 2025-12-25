@@ -1,0 +1,582 @@
+[
+  {
+    "id": "ROM865175F4",
+    "neighborhood": "Testaccio",
+    "price": 741386,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "size_sqm": 123,
+    "property_type": "townhouse",
+    "description": "Nestled in the heart of Testaccio, Rome, this charming townhouse boasts 3 bedrooms, 2 bathrooms, and 123 sqm of elegant living space. Immerse yourself in the authentic foodie culture of this vibrant neighborhood, with a traditional market just steps away showcasing the best of Roman cuisine. Live like a true Roman in this property that embodies the essence of Testaccio's historic charm and culinary traditions.",
+    "neighborhood_description": "Testaccio is a vibrant and lively neighborhood in Rome known for its authentic foodie culture and traditional market. Residents enjoy strolling through the bustling streets filled with local vendors selling fresh produce and sampling delicious Roman cuisine. With easy access to public transportation like the Metro B Piramide and tram 3, as well as attractions like the MACRO museum and Monte Testaccio, Testaccio offers a unique and charming lifestyle for its residents.",
+    "amenities": [
+      "nightlife",
+      "trattorias",
+      "cultural centers"
+    ],
+    "transport_options": [
+      "Metro B Piramide",
+      "tram 3",
+      "bus connections"
+    ],
+    "nearby_attractions": [
+      "MACRO museum",
+      "Monte Testaccio",
+      "food market"
+    ],
+    "architectural_style": "industrial chic",
+    "image_url": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800",
+    "image_description": "industrial chic townhouse in Testaccio with 3 bedrooms"
+  },
+  {
+    "id": "ROM1C56A798",
+    "neighborhood": "Monti",
+    "price": 986799,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "size_sqm": 129,
+    "property_type": "townhouse",
+    "description": "Step into the heart of Rome's charming Monti neighborhood with this stunning 4-bedroom townhouse boasting 129 sqm of elegant living space. Nestled among trendy vintage boutiques and picturesque cobbled streets, this historic central gem offers a perfect blend of modern luxury and old-world charm. Experience the best of Rome right at your doorstep with this unique property in one of the city's most sought-after locations.",
+    "neighborhood_description": "Monti is a trendy and historic neighborhood in central Rome known for its boutique shops and quaint cafes. Residents enjoy the vibrant atmosphere and picturesque cobblestone streets, as well as the convenience of being within walking distance to the Metro B Cavour and Termini train station. With iconic attractions like the Colosseum and Roman Forum nearby, Monti offers a unique blend of history, culture, and modern living for its residents.",
+    "amenities": [
+      "restaurants",
+      "cafes",
+      "wine bars"
+    ],
+    "transport_options": [
+      "Metro B Cavour",
+      "walkable to Termini",
+      "central location"
+    ],
+    "nearby_attractions": [
+      "Colosseum",
+      "Roman Forum",
+      "artisan shops"
+    ],
+    "architectural_style": "traditional",
+    "image_url": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800",
+    "image_description": "traditional townhouse in Monti with 4 bedrooms"
+  },
+  {
+    "id": "ROM41475148",
+    "neighborhood": "Testaccio",
+    "price": 672003,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "size_sqm": 108,
+    "property_type": "townhouse",
+    "description": "Experience the true essence of Roman living in this charming 3 bedroom, 2 bathroom townhouse nestled in the heart of Testaccio. Embrace the authentic foodie culture with a bustling traditional market just steps away, offering a feast for the senses with fresh produce and local delicacies. Immerse yourself in the vibrant neighborhood, where the spirit of Rome comes alive through its rich culinary traditions and historic charm.",
+    "neighborhood_description": "Testaccio is a vibrant neighborhood in Rome known for its authentic foodie culture and traditional market. Residents can enjoy exploring the historic MACRO museum and taking in the picturesque views from Monte Testaccio. With easy access to public transportation like the Metro B Piramide and tram 3, Testaccio offers a convenient and bustling lifestyle for its residents.",
+    "amenities": [
+      "trattorias",
+      "cultural centers",
+      "nightlife"
+    ],
+    "transport_options": [
+      "Metro B Piramide",
+      "tram 3",
+      "bus connections"
+    ],
+    "nearby_attractions": [
+      "MACRO museum",
+      "Monte Testaccio",
+      "food market"
+    ],
+    "architectural_style": "traditional",
+    "image_url": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800",
+    "image_description": "traditional townhouse in Testaccio with 3 bedrooms"
+  },
+  {
+    "id": "ROMC096F166",
+    "neighborhood": "San Lorenzo",
+    "price": 535643,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "size_sqm": 139,
+    "property_type": "townhouse",
+    "description": "This modern townhouse in the heart of San Lorenzo, Rome boasts 3 bedrooms, 2 bathrooms, and 139 sqm of stylish living space. Situated in a vibrant student alternative creative university neighborhood, this home is perfect for those looking to immerse themselves in a dynamic artistic community. Enjoy the bustling university district and the colorful street art that adorns the streets, making this property a unique and exciting place to call home.",
+    "neighborhood_description": "San Lorenzo in Rome is a vibrant and diverse neighborhood known for its student population, alternative atmosphere, and creative community. With the presence of Sapienza University, the area is a hub for young intellectuals, artists, and musicians. Residents can enjoy easy access to public transportation, including tram lines 3 and 19, making it convenient to explore the city. Additionally, the neighborhood is home to the historic Verano cemetery, adding a touch of history and culture to the lively surroundings.",
+    "amenities": [
+      "student bars",
+      "music venues",
+      "ethnic restaurants"
+    ],
+    "transport_options": [
+      "tram 3 and 19",
+      "near Termini",
+      "bus connections"
+    ],
+    "nearby_attractions": [
+      "Sapienza University",
+      "Verano cemetery",
+      "alternative venues"
+    ],
+    "architectural_style": "industrial chic",
+    "image_url": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800",
+    "image_description": "industrial chic townhouse in San Lorenzo with 3 bedrooms"
+  },
+  {
+    "id": "ROM59B3DF8C",
+    "neighborhood": "Aventino",
+    "price": 1124766,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "size_sqm": 103,
+    "property_type": "villa",
+    "description": "Nestled in the exclusive and prestigious hilltop neighborhood of Aventino in Rome, this charming villa boasts 2 bedrooms, 2 bathrooms, and 103 sqm of living space. The hilltop location offers breathtaking views of the city, while the meticulously maintained gardens provide a tranquil retreat from the hustle and bustle of urban life. Experience the epitome of luxury living in one of Rome's most sought-after locations.",
+    "neighborhood_description": "Aventino, located in the heart of Rome, offers residents an exclusive and prestigious lifestyle on its quiet hilltop. With stunning views of the city and charming cobblestone streets, this neighborhood provides a peaceful retreat from the bustling city below. Residents can enjoy leisurely walks through the Orange Garden, and marvel at the unique Keyhole view of St. Peter's Basilica, making Aventino a truly special place to call home in Rome.",
+    "amenities": [
+      "private gardens",
+      "parks",
+      "embassies"
+    ],
+    "transport_options": [
+      "Metro B Circo Massimo",
+      "limited bus",
+      "quiet streets"
+    ],
+    "nearby_attractions": [
+      "Orange Garden",
+      "Keyhole view",
+      "Santa Sabina"
+    ],
+    "architectural_style": "classic Roman",
+    "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800",
+    "image_description": "classic Roman villa in Aventino with 2 bedrooms"
+  },
+  {
+    "id": "ROM40F9D81B",
+    "neighborhood": "Parioli",
+    "price": 599970,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "size_sqm": 97,
+    "property_type": "apartment",
+    "description": "Indulge in the luxurious lifestyle of Parioli with this exquisite 2-bedroom apartment boasting 97 sqm of elegant living space. Nestled in the heart of an affluent residential enclave, surrounded by verdant parks and majestic villas, this property offers a tranquil retreat in the bustling city of Rome. Embrace the charm of villa-lined streets and enjoy easy access to embassy districts, making this a coveted address for those seeking sophistication and style in one of Rome's most prestigious neighborhoods.",
+    "neighborhood_description": "Parioli is a prestigious neighborhood in Rome known for its affluent residents, green spaces, and beautiful embassy buildings. Residents enjoy a high-quality lifestyle with easy access to transportation options like tram 2 and 3, as well as bus connections. The neighborhood is home to attractions such as the stunning Villa Borghese park and the contemporary art museum MAXXI, making it a desirable place to live for those who appreciate culture and luxury.",
+    "amenities": [
+      "private schools",
+      "tennis clubs",
+      "upscale shops"
+    ],
+    "transport_options": [
+      "tram 2 and 3",
+      "bus connections",
+      "quiet area"
+    ],
+    "nearby_attractions": [
+      "Villa Borghese nearby",
+      "MAXXI museum",
+      "Auditorium"
+    ],
+    "architectural_style": "modern",
+    "image_url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800",
+    "image_description": "modern apartment in Parioli with 2 bedrooms"
+  },
+  {
+    "id": "ROM0EB14798",
+    "neighborhood": "San Lorenzo",
+    "price": 547063,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "size_sqm": 112,
+    "property_type": "loft",
+    "description": "Experience the vibrant energy of San Lorenzo in this stylish loft boasting 3 bedrooms, 3 bathrooms, and 112 sqm of modern living space. Nestled in the heart of Rome's student alternative creative university district, immerse yourself in a neighborhood filled with street art and cultural charm. Live amongst the artistic community and indulge in the dynamic atmosphere of this eclectic area.",
+    "neighborhood_description": "San Lorenzo in Rome is a vibrant neighborhood known for its student population, alternative culture, and creative atmosphere. With the presence of Sapienza University, the largest university in Europe, the area is always buzzing with energy and creativity. Residents enjoy easy access to public transportation, with tram lines 3 and 19 running through the neighborhood, making it convenient to explore the city. In addition, the neighborhood is home to the historic Verano cemetery, adding a unique and contemplative element to the area's",
+    "amenities": [
+      "student bars",
+      "bookshops",
+      "music venues"
+    ],
+    "transport_options": [
+      "tram 3 and 19",
+      "near Termini",
+      "bus connections"
+    ],
+    "nearby_attractions": [
+      "Sapienza University",
+      "Verano cemetery",
+      "alternative venues"
+    ],
+    "architectural_style": "art deco",
+    "image_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800",
+    "image_description": "art deco loft in San Lorenzo with 3 bedrooms"
+  },
+  {
+    "id": "ROM56BE165F",
+    "neighborhood": "EUR",
+    "price": 888623,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "size_sqm": 100,
+    "property_type": "loft",
+    "description": "Discover the epitome of modern elegance in this stunning 3-bedroom, 3-bathroom loft located in the vibrant EUR district of Rome. Boasting 100 sqm of sleek, contemporary design, this property offers wide, spacious living areas perfect for both relaxation and entertaining. Embrace a lifestyle of convenience and luxury in a neighborhood known for its modern business amenities and residential charm.",
+    "neighborhood_description": "EUR, Rome is a vibrant neighborhood known for its modern and spacious residential and business areas. With easy access to the Metro B EUR stations and excellent road connections, residents can easily navigate the city. The neighborhood is home to attractions such as the Museum of Civilization and the picturesque EUR lake, making it a unique and desirable place to live for those seeking a mix of culture and tranquility.",
+    "amenities": [
+      "sports facilities",
+      "shopping malls",
+      "parks"
+    ],
+    "transport_options": [
+      "Metro B EUR stations",
+      "excellent road access",
+      "parking available"
+    ],
+    "nearby_attractions": [
+      "Museum of Civilization",
+      "EUR lake",
+      "modern architecture"
+    ],
+    "architectural_style": "renovated historic",
+    "image_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800",
+    "image_description": "renovated historic loft in EUR with 3 bedrooms"
+  },
+  {
+    "id": "ROMAC8410AE",
+    "neighborhood": "Monti",
+    "price": 1344295,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "size_sqm": 97,
+    "property_type": "penthouse",
+    "description": "Discover luxury living in the heart of Rome with this stunning 3-bedroom, 3-bathroom penthouse in the trendy Monti neighborhood. Boasting vintage boutiques, charming cobbled streets, and just steps away from iconic landmarks, this 97 sqm property offers the perfect blend of historic charm and modern convenience. Indulge in the vibrant local culture and immerse yourself in the bustling energy of this boutique-filled central district.",
+    "neighborhood_description": "Monti is a trendy and historic neighborhood located in central Rome, known for its boutique shops and vibrant atmosphere. Residents can easily access the Metro B line at Cavour station, as well as being within walking distance to Termini train station. With iconic attractions such as the Colosseum and Roman Forum nearby, Monti offers a unique blend of history, culture, and modern convenience for its residents.",
+    "amenities": [
+      "wine bars",
+      "cafes",
+      "boutique shops"
+    ],
+    "transport_options": [
+      "Metro B Cavour",
+      "walkable to Termini",
+      "central location"
+    ],
+    "nearby_attractions": [
+      "Colosseum",
+      "Roman Forum",
+      "artisan shops"
+    ],
+    "architectural_style": "contemporary",
+    "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800",
+    "image_description": "contemporary penthouse in Monti with 3 bedrooms"
+  },
+  {
+    "id": "ROMF1445185",
+    "neighborhood": "Campo de' Fiori",
+    "price": 1101607,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "size_sqm": 56,
+    "property_type": "penthouse",
+    "description": "Discover the epitome of Roman luxury living in this stunning 1-bedroom penthouse in the vibrant Campo de' Fiori neighborhood. Boasting a prime location in the heart of Rome's historic center, residents can immerse themselves in the bustling daily market and vibrant nightlife scene just steps from their doorstep. With 56 sqm of stylishly designed living space, this property offers the perfect blend of comfort and convenience for those seeking to experience the unique charm of this iconic Italian city.",
+    "neighborhood_description": "Campo de' Fiori is a vibrant neighborhood in Rome known for its historic charm and lively atmosphere. Residents enjoy the bustling central market where they can find fresh produce, flowers, and local goods. With its proximity to major sites and a variety of restaurants and bars, Campo de' Fiori is the perfect place for those who want to immerse themselves in the city's culture and nightlife.",
+    "amenities": [
+      "market",
+      "historic shops",
+      "bars"
+    ],
+    "transport_options": [
+      "bus hub",
+      "walkable to major sites",
+      "no metro"
+    ],
+    "nearby_attractions": [
+      "Campo market",
+      "Palazzo Farnese",
+      "Jewish Quarter nearby"
+    ],
+    "architectural_style": "modern",
+    "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800",
+    "image_description": "modern penthouse in Campo de' Fiori with 1 bedrooms"
+  },
+  {
+    "id": "ROM07D77E66",
+    "neighborhood": "EUR",
+    "price": 814257,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "size_sqm": 82,
+    "property_type": "villa",
+    "description": "This stunning villa in the heart of EUR, Rome boasts sleek modern architecture and spacious interiors perfect for those seeking a luxurious lifestyle. With 2 bedrooms, 2 bathrooms, and 82 sqm of living space, this property offers a perfect blend of comfort and style. Located in a modern business residential area, residents can enjoy wide open spaces and a vibrant community atmosphere, making it an ideal investment opportunity in one of Rome's most sought-after neighborhoods.",
+    "neighborhood_description": "EUR, Rome is a modern and spacious neighborhood with a mix of residential and business buildings. The area boasts excellent road access and easy access to the Metro B EUR stations, making it convenient for residents to get around the city. Residents can enjoy the Museum of Civilization and the picturesque EUR lake, adding to the charm and appeal of this unique neighborhood.",
+    "amenities": [
+      "shopping malls",
+      "offices",
+      "sports facilities"
+    ],
+    "transport_options": [
+      "Metro B EUR stations",
+      "excellent road access",
+      "parking available"
+    ],
+    "nearby_attractions": [
+      "Museum of Civilization",
+      "EUR lake",
+      "modern architecture"
+    ],
+    "architectural_style": "industrial chic",
+    "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800",
+    "image_description": "industrial chic villa in EUR with 2 bedrooms"
+  },
+  {
+    "id": "ROM2A001C9D",
+    "neighborhood": "Trastevere",
+    "price": 447463,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "size_sqm": 145,
+    "property_type": "apartment",
+    "description": "Nestled within the vibrant and bohemian neighborhood of Trastevere in Rome, this exquisite 3-bedroom, 3-bathroom apartment boasts 145 sqm of authentic Italian charm. Featuring cobblestone streets and surrounded by artisan shops, this property offers a unique blend of artistic flair and historic elegance. Immerse yourself in the rich culture of Rome from the comfort of this truly remarkable home in one of the city's most sought-after areas.",
+    "neighborhood_description": "Trastevere is a charming neighborhood in Rome known for its bohemian atmosphere and artistic vibe. Residents enjoy wandering through its authentic cobblestone streets, lined with colorful buildings and lively cafes. With easy access to tram line 8 and bus connections, getting around the city is a breeze. The neighborhood is home to attractions such as the beautiful Santa Maria church and the stunning views from Gianicolo hill, making it a special place to call home for those who appreciate history, culture, and",
+    "amenities": [
+      "bars",
+      "art galleries",
+      "restaurants"
+    ],
+    "transport_options": [
+      "tram line 8",
+      "bus connections",
+      "walkable to center"
+    ],
+    "nearby_attractions": [
+      "Santa Maria church",
+      "Gianicolo hill",
+      "Sunday market"
+    ],
+    "architectural_style": "art deco",
+    "image_url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800",
+    "image_description": "art deco apartment in Trastevere with 3 bedrooms"
+  },
+  {
+    "id": "ROM40F33760",
+    "neighborhood": "Campo de' Fiori",
+    "price": 1877512,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "size_sqm": 81,
+    "property_type": "villa",
+    "description": "Discover the charm of Rome from this stunning 2-bedroom villa located in the vibrant neighborhood of Campo de' Fiori. With its prime location near a daily market and bustling nightlife hub, this 81 sqm property offers the perfect blend of historic ambiance and modern conveniences. Immerse yourself in the lively atmosphere of this central market neighborhood while enjoying the comfort and luxury of this chic villa in the heart of Rome.",
+    "neighborhood_description": "Campo de' Fiori is a vibrant and historic neighborhood in the heart of Rome, known for its lively market during the day and bustling nightlife in the evening. Residents enjoy the convenience of being able to walk to major sites like Piazza Navona and the Pantheon, as well as having easy access to public transportation with a bus hub nearby. The neighborhood's charming cobblestone streets and beautiful architecture, including the stunning Palazzo Farnese, make Campo de' Fiori a truly special place",
+    "amenities": [
+      "market",
+      "restaurants",
+      "historic shops"
+    ],
+    "transport_options": [
+      "bus hub",
+      "walkable to major sites",
+      "no metro"
+    ],
+    "nearby_attractions": [
+      "Campo market",
+      "Palazzo Farnese",
+      "Jewish Quarter nearby"
+    ],
+    "architectural_style": "contemporary",
+    "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800",
+    "image_description": "contemporary villa in Campo de' Fiori with 2 bedrooms"
+  },
+  {
+    "id": "ROM24884036",
+    "neighborhood": "Prati",
+    "price": 463186,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "size_sqm": 94,
+    "property_type": "studio",
+    "description": "Nestled in the heart of Rome's upscale Prati neighborhood, this elegant studio boasts two spacious bedrooms, a luxurious bathroom, and 94 square meters of stylish living space. Surrounded by wide boulevards and elegant buildings, this property is perfect for those seeking a sophisticated urban lifestyle in a prime location known for its professional atmosphere and upscale shopping opportunities. Don't miss the chance to experience Rome's finest in this chic and inviting studio.",
+    "neighborhood_description": "Prati, located in Rome, offers a sophisticated and upscale lifestyle with its elegant professional atmosphere and high-end shopping options. Residents can easily navigate the neighborhood with convenient access to the Metro A line at Lepanto and Ottaviano stations, as well as multiple bus lines. Prati's proximity to iconic attractions such as Vatican City and Castel Sant'Angelo adds to its appeal, making it a desirable neighborhood for those seeking a blend of luxury and history in the heart of Rome.",
+    "amenities": [
+      "law offices",
+      "high-end shops",
+      "medical centers"
+    ],
+    "transport_options": [
+      "Metro A Lepanto/Ottaviano",
+      "multiple bus lines",
+      "near Vatican"
+    ],
+    "nearby_attractions": [
+      "Vatican City",
+      "Castel Sant'Angelo",
+      "shopping district"
+    ],
+    "architectural_style": "classic Roman",
+    "image_url": "https://images.unsplash.com/photo-1560448075-bb485b067938?w=800",
+    "image_description": "classic Roman studio in Prati with 2 bedrooms"
+  },
+  {
+    "id": "ROMFB01D5D4",
+    "neighborhood": "Ostiense",
+    "price": 688406,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "size_sqm": 97,
+    "property_type": "penthouse",
+    "description": "Discover the epitome of modern urban living in this stunning penthouse located in the vibrant neighborhood of Ostiense, Rome. Boasting 3 bedrooms, 3 bathrooms, and 97 sqm of contemporary living space, this residence seamlessly blends industrial charm with artistic flair. Immerse yourself in the dynamic atmosphere of converted warehouses and colorful street art, making this penthouse a truly unique and inspiring place to call home in the heart of Rome.",
+    "neighborhood_description": "Ostiense is a vibrant neighborhood in Rome known for its emerging artistic scene and industrial modern vibe. With easy access to Metro B stations and the Roma-Lido train, residents can easily explore all that the city has to offer. Unique attractions like the Centrale Montemartini museum housed in a former power plant and the iconic Gasometer add to the neighborhood's charm and appeal for those looking for a dynamic and creative lifestyle.",
+    "amenities": [
+      "co-working",
+      "innovative restaurants",
+      "clubs"
+    ],
+    "transport_options": [
+      "Metro B stations",
+      "Roma-Lido train",
+      "good connections"
+    ],
+    "nearby_attractions": [
+      "Centrale Montemartini",
+      "Gasometer",
+      "food scene"
+    ],
+    "architectural_style": "contemporary",
+    "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800",
+    "image_description": "contemporary penthouse in Ostiense with 3 bedrooms"
+  },
+  {
+    "id": "ROM431B997A",
+    "neighborhood": "Aventino",
+    "price": 870709,
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "size_sqm": 201,
+    "property_type": "studio",
+    "description": "Nestled in the prestigious and exclusive hilltop neighborhood of Aventino, this stunning studio boasts 5 bedrooms, 5 bathrooms, and 201 sqm of luxurious living space. Enjoy the tranquility and breathtaking views from the hilltop location, while surrounded by lush gardens that provide a serene retreat from the bustling city below. Experience the epitome of elegant Roman living in this exquisite property.",
+    "neighborhood_description": "Aventino is a neighborhood in Rome known for its exclusive and quiet atmosphere, situated on a prestigious hilltop overlooking the city. Residents enjoy a peaceful lifestyle away from the hustle and bustle of the city center, with easy access to the Metro B Circo Massimo and limited bus services for transportation. The neighborhood boasts attractions such as the scenic Orange Garden and the famous Keyhole view, making it a unique and desirable place to call home in Rome.",
+    "amenities": [
+      "quiet restaurants",
+      "private gardens",
+      "parks"
+    ],
+    "transport_options": [
+      "Metro B Circo Massimo",
+      "limited bus",
+      "quiet streets"
+    ],
+    "nearby_attractions": [
+      "Orange Garden",
+      "Keyhole view",
+      "Santa Sabina"
+    ],
+    "architectural_style": "contemporary",
+    "image_url": "https://images.unsplash.com/photo-1560448075-bb485b067938?w=800",
+    "image_description": "contemporary studio in Aventino with 5 bedrooms"
+  },
+  {
+    "id": "ROM0EE03B6B",
+    "neighborhood": "Prati",
+    "price": 1397186,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "size_sqm": 115,
+    "property_type": "penthouse",
+    "description": "Indulge in luxury living at this exquisite 3-bedroom penthouse in the heart of Prati, Rome. Boasting 115 sqm of elegant space, this property offers a sophisticated retreat with two bathrooms and stunning views of wide boulevards and elegant buildings. Immerse yourself in the upscale shopping scene and professional atmosphere of this coveted neighborhood, where style and convenience converge seamlessly.",
+    "neighborhood_description": "Prati is a chic and sophisticated neighborhood in Rome known for its upscale shopping and elegant atmosphere. Residents enjoy easy access to public transportation, with the Metro A Lepanto/Ottaviano stations nearby and multiple bus lines running through the area. The neighborhood is also home to iconic attractions such as Vatican City and Castel Sant'Angelo, making it a desirable place to live for those looking for a mix of luxury and history in the heart of the city.",
+    "amenities": [
+      "restaurants",
+      "medical centers",
+      "law offices"
+    ],
+    "transport_options": [
+      "Metro A Lepanto/Ottaviano",
+      "multiple bus lines",
+      "near Vatican"
+    ],
+    "nearby_attractions": [
+      "Vatican City",
+      "Castel Sant'Angelo",
+      "shopping district"
+    ],
+    "architectural_style": "minimalist",
+    "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800",
+    "image_description": "minimalist penthouse in Prati with 3 bedrooms"
+  },
+  {
+    "id": "ROM16B31404",
+    "neighborhood": "Ostiense",
+    "price": 513371,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "size_sqm": 155,
+    "property_type": "townhouse",
+    "description": "Experience the perfect blend of artistic industrial charm in this spacious 4-bedroom, 3-bathroom townhouse located in the vibrant Ostiense neighborhood of Rome. Boasting 155 sqm of modern living space, this unique property showcases the character of converted warehouses and the energy of street art, making it a truly one-of-a-kind living experience in the heart of a rapidly emerging artistic hub. Embrace the dynamic atmosphere and creative spirit of Ostiense while enjoying the convenience of nearby amenities, trendy cafes, and easy access to transportation options.",
+    "neighborhood_description": "Ostiense is a vibrant neighborhood in Rome known for its emerging artistic scene and industrial modern vibe. Residents enjoy easy access to the Metro B stations and Roma-Lido train, making it a convenient and well-connected area to live in. The neighborhood is home to unique attractions such as the Centrale Montemartini museum and the iconic Gasometer, adding to its cultural appeal and making it a special place for those seeking a dynamic lifestyle in the heart of Rome.",
+    "amenities": [
+      "galleries",
+      "co-working",
+      "clubs"
+    ],
+    "transport_options": [
+      "Metro B stations",
+      "Roma-Lido train",
+      "good connections"
+    ],
+    "nearby_attractions": [
+      "Centrale Montemartini",
+      "Gasometer",
+      "food scene"
+    ],
+    "architectural_style": "art deco",
+    "image_url": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800",
+    "image_description": "art deco townhouse in Ostiense with 4 bedrooms"
+  },
+  {
+    "id": "ROM69FB532B",
+    "neighborhood": "Parioli",
+    "price": 2498424,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "size_sqm": 97,
+    "property_type": "villa",
+    "description": "Nestled in the prestigious neighborhood of Parioli, Rome, this charming villa boasts 2 bedrooms, 2 bathrooms, and 97 sqm of elegant living space. Surrounded by lush greenery and embassy residences, the villa offers a tranquil retreat from the bustling city life. Enjoy leisurely strolls along villa-lined streets and relaxing picnics in the nearby parks, making this property the epitome of sophisticated living in the heart of Rome.",
+    "neighborhood_description": "Parioli is a luxurious neighborhood in Rome known for its upscale residential areas, green spaces, and numerous embassies. Residents enjoy a peaceful and elegant lifestyle, with easy access to the beautiful Villa Borghese park and the contemporary art collections at the MAXXI museum. The neighborhood is well-connected by tram and bus, making it convenient for residents to explore the rest of the city.",
+    "amenities": [
+      "parks",
+      "tennis clubs",
+      "private schools"
+    ],
+    "transport_options": [
+      "tram 2 and 3",
+      "bus connections",
+      "quiet area"
+    ],
+    "nearby_attractions": [
+      "Villa Borghese nearby",
+      "MAXXI museum",
+      "Auditorium"
+    ],
+    "architectural_style": "art deco",
+    "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800",
+    "image_description": "art deco villa in Parioli with 2 bedrooms"
+  },
+  {
+    "id": "ROMF54D56EF",
+    "neighborhood": "Trastevere",
+    "price": 680008,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "size_sqm": 134,
+    "property_type": "townhouse",
+    "description": "Immerse yourself in the vibrant charm of Trastevere with this stunning townhouse boasting 3 bedrooms, 2 bathrooms, and 134 sqm of stylish living space. Nestled in the heart of Rome's bohemian artistic district, you'll be surrounded by cobblestone streets and artisan shops, creating a truly authentic and inspiring atmosphere. Indulge in the rich culture and history of this unique neighborhood while enjoying the modern comforts of this exquisite property.",
+    "neighborhood_description": "Trastevere is a charming and vibrant neighborhood in Rome known for its bohemian atmosphere and artistic community. Residents enjoy strolling along the cobblestone streets, admiring the historic buildings and colorful murals that line the area. With easy access to public transportation, such as tram line 8 and bus connections, residents can easily explore the many attractions in the area, including the beautiful Santa Maria church and the stunning views from Gianicolo hill.",
+    "amenities": [
+      "vintage shops",
+      "restaurants",
+      "art galleries"
+    ],
+    "transport_options": [
+      "tram line 8",
+      "bus connections",
+      "walkable to center"
+    ],
+    "nearby_attractions": [
+      "Santa Maria church",
+      "Gianicolo hill",
+      "Sunday market"
+    ],
+    "architectural_style": "renovated historic",
+    "image_url": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800",
+    "image_description": "renovated historic townhouse in Trastevere with 3 bedrooms"
+  }
+]
